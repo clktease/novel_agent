@@ -1,0 +1,21 @@
+# SAO Underworld Multi-Agent Simulation
+# Core Framework
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+
+# Memory & Storage
+langgraph-checkpoint-sqlite>=2.0.0
+
+# UI & Formatting
+rich>=13.0.0
+prompt_toolkit>=3.0.0
+
+# Data & Validation
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Utilities
+colorama>=0.4.6
